@@ -7,6 +7,14 @@ output:
 
 This gallery showcases interactive data visualizations created with [animint2](https://github.com/animint/animint2) for my GSoC 2027 test solutions.
 
+<style>
+  body { font-size: 16px; line-height: 1.6; }
+  table { font-size: 16px; width: 100%; }
+  th, td { vertical-align: middle !important; padding: 12px 14px !important; }
+  td:nth-child(2), td:nth-child(3) { white-space: nowrap; font-size: 16px; }
+  td img { max-width: 680px; height: auto; }
+</style>
+
 ```{r Ropts, echo=FALSE}
 options(width=200)
 knitr::opts_chunk$set(
